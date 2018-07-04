@@ -10,6 +10,12 @@ Wildfly is available from http://wildfly.org/downloads/ for development use, the
 ## Switchyard
 The switchyard component framework is available as a module for Wildfly or JBoss via http://switchyard.jboss.org/downloads/.
 
+## Credits
+Several resources were used in figuring out how to make this work, I feel it necessary to cite these.
+1. Gary Liu published a youtube video and a blog post that was instrumental in figuring out the REST bindings.
+a. http://ggl-consulting.blogspot.com/2015/05/jboss-fsw-development-switchyard.html
+b. https://www.youtube.com/watch?v=BEvUDNNNh8k
+
 # REST API Binding
 There are decent tutorials available on connecting REST binding to Switchyard. I intend to expand on these in areas that I found them lacking.
 
