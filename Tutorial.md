@@ -11,7 +11,7 @@ The switchyard component framework is available as a module for Wildfly or JBoss
 
 # REST API Binding
 
-# SQL Connector
+# SQL Connector Module
 
 # SQL Binding
 
