@@ -10,9 +10,10 @@ Wildfly is available from http://wildfly.org/downloads/ for development use, the
 The switchyard component framework is available as a module for Wildfly or JBoss via http://switchyard.jboss.org/downloads/.
 
 # REST API Binding
-There are decent tutorials available on connecting REST binding to switchyard. I intend to expand on these in areas that I found them lacking.
+There are decent tutorials available on connecting REST binding to Switchyard. I intend to expand on these in areas that I found them lacking.
 
 # SQL Connector Module
+The only resource I found related to creating a SQL binding for switchyard was the quickstart included with the Switchyard download. This resource provided a method to do periodic polling for a "SELECT" query and a method to perform an "INSERT" and "DELETE". There is currently no example of performing an "UPDATE" or any query that requires providing more than one object.
 
 # SQL Binding
 
